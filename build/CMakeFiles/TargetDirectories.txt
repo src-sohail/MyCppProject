@@ -1,0 +1,3 @@
+C:/CI-CD/MyCppProject/build/CMakeFiles/MyCppProject.dir
+C:/CI-CD/MyCppProject/build/CMakeFiles/edit_cache.dir
+C:/CI-CD/MyCppProject/build/CMakeFiles/rebuild_cache.dir
