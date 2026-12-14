@@ -2,6 +2,6 @@
 
 int main()
 {
-    std::cout << "Hello from CI/CD Pipeline!" << std::endl;
+    std::cout << "My second automated CI/CD build is successful!" << std::endl;
     return 0;
 }
