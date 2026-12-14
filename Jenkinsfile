@@ -14,7 +14,8 @@ pipeline {
         }
 
         stage('Build') {
-            steps {
+    	    steps {
+                bat 'if exist build rmdir /s /q build'
                 bat 'cmake -S . -B build -G "MinGW Makefiles"'
                 bat 'cmake --build build'
             }
